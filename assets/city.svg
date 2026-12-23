@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="Contribution city: 590 contributions in the last year, 71 active days, busiest day 46.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="Contribution city: 591 contributions in the last year, 71 active days, busiest day 46.">
 <style>
 text{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -415,7 +415,7 @@ text{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-ser
 <polygon points="1101.7,504.9 1113.2,511.3 1113.2,508.3 1101.7,501.9" fill="#1a4d47"/><polygon points="1124.7,504.9 1113.2,511.3 1113.2,508.3 1124.7,501.9" fill="#164139"/><polygon points="1113.2,495.5 1124.7,501.9 1113.2,508.3 1101.7,501.9" fill="#25645a"/>
 <polygon points="1088.6,512.2 1100.1,518.6 1100.1,515.6 1088.6,509.2" fill="#1a4d47"/><polygon points="1111.6,512.2 1100.1,518.6 1100.1,515.6 1111.6,509.2" fill="#164139"/><polygon points="1100.1,502.8 1111.6,509.2 1100.1,515.6 1088.6,509.2" fill="#25645a"/>
 <polygon points="1075.5,519.5 1087,525.9 1087,522.9 1075.5,516.5" fill="#1a4d47"/><polygon points="1098.5,519.5 1087,525.9 1087,522.9 1098.5,516.5" fill="#164139"/><polygon points="1087,510.1 1098.5,516.5 1087,522.9 1075.5,516.5" fill="#25645a"/>
-<g class="up" style="transform-origin:1068.1px 530px;animation-delay:1.9s"><polygon points="1062.4,526.8 1073.9,533.2 1073.9,509.7 1062.4,503.3" fill="#2f8f7c"/><polygon points="1085.4,526.8 1073.9,533.2 1073.9,509.7 1085.4,503.3" fill="#236d5f"/><polygon points="1073.9,496.9 1085.4,503.3 1073.9,509.7 1062.4,503.3" fill="#4db69e"/><polygon points="1065,519.3 1067.6,520.7 1067.6,516.7 1065,515.3" fill="#0c3a35" opacity=".32"/><polygon points="1082.8,519.3 1080.2,520.7 1080.2,516.7 1082.8,515.3" fill="#0c3a35" opacity=".32"/><polygon points="1069.7,521.9 1072.3,523.3 1072.3,519.3 1069.7,517.9" fill="#0c3a35" opacity=".32"/><polygon points="1078.1,521.9 1075.5,523.3 1075.5,519.3 1078.1,517.9" fill="#0c3a35" opacity=".32"/></g>
+<g class="up" style="transform-origin:1068.1px 530px;animation-delay:1.9s"><polygon points="1062.4,526.8 1073.9,533.2 1073.9,503.5 1062.4,497.1" fill="#2f8f7c"/><polygon points="1085.4,526.8 1073.9,533.2 1073.9,503.5 1085.4,497.1" fill="#236d5f"/><polygon points="1073.9,490.7 1085.4,497.1 1073.9,503.5 1062.4,497.1" fill="#4db69e"/><polygon points="1065,519.3 1067.6,520.7 1067.6,516.7 1065,515.3" fill="#0c3a35" opacity=".32"/><polygon points="1082.8,519.3 1080.2,520.7 1080.2,516.7 1082.8,515.3" fill="#0c3a35" opacity=".32"/><polygon points="1069.7,521.9 1072.3,523.3 1072.3,519.3 1069.7,517.9" fill="#0c3a35" opacity=".32"/><polygon points="1078.1,521.9 1075.5,523.3 1075.5,519.3 1078.1,517.9" fill="#0c3a35" opacity=".32"/><polygon points="1065,510.3 1067.6,511.7 1067.6,507.7 1065,506.3" fill="#0c3a35" opacity=".32"/><polygon points="1082.8,510.3 1080.2,511.7 1080.2,507.7 1082.8,506.3" fill="#0c3a35" opacity=".32"/><polygon points="1069.7,512.9 1072.3,514.3 1072.3,510.3 1069.7,508.9" fill="#fff3c4" class="tw" style="animation-delay:-0s"/><polygon points="1078.1,512.9 1075.5,514.3 1075.5,510.3 1078.1,508.9" fill="#fff3c4"/></g>
 <g class="late"><path d="M759.5,173v-34h26" fill="none" stroke="#ffd479" stroke-width="2"/><circle class="pulse" cx="759.5" cy="173" r="4.500" fill="#ffd479"/><g text-anchor="start"><text x="793.5" y="141" font-size="22" font-weight="700" fill="#ffd479">46 in one day</text><text x="793.5" y="164" font-size="18" fill="#f1fbf8">June 30</text></g></g>
 <circle class="mote" style="animation-delay:-0s" cx="0" cy="120" r="1.2" fill="#7ff0d4"/>
 <circle class="mote" style="animation-delay:-1.7s" cx="173" cy="217" r="1.8" fill="#7ff0d4"/>
@@ -440,7 +440,7 @@ text{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-ser
 <circle class="mote" style="animation-delay:-1s" cx="1060" cy="220" r="2.4" fill="#7ff0d4"/>
 <circle class="mote" style="animation-delay:-2.7s" cx="33" cy="317" r="1.2" fill="#7ff0d4"/>
 <text class="m" x="48" y="66" font-size="18" letter-spacing="1" fill="#7ff0d4">contribution city</text>
-<text x="46" y="122" font-size="56" font-weight="800" letter-spacing="-1" fill="#f1fbf8">590</text>
+<text x="46" y="122" font-size="56" font-weight="800" letter-spacing="-1" fill="#f1fbf8">591</text>
 <text x="48" y="154" font-size="20" fill="#a5cfc6">contributions in the last year</text>
 <text x="48" y="528" font-size="20" fill="#f1fbf8">71 active days</text>
 <text x="48" y="556" font-size="20" fill="#f1fbf8">6-day best streak</text></g>
