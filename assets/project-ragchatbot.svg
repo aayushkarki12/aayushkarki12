@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 300" role="img" aria-label="RagChatbot: Chat with your own documents, with cited sources.">
+<style>
+text{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.glow{animation:drift 14s ease-in-out infinite alternate}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.in{animation:in .8s ease-out both}
+.gx{transform-box:fill-box;transform-origin:left;animation:gx 1.2s cubic-bezier(.2,.9,.25,1) .4s both}
+.gy{transform-box:fill-box;transform-origin:bottom;animation:gy .9s cubic-bezier(.2,.9,.25,1) both}
+@keyframes drift{to{transform:translate(177px,20px)}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+@keyframes gx{from{transform:scaleX(0)}}
+@keyframes gy{from{transform:scaleY(0)}}
+.cur{animation:pulse 1.1s steps(1) infinite}
+.ring{animation:ring 1.6s ease-out .3s both}
+@keyframes ring{from{stroke-dasharray:0 276.5}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c5a50"/><stop offset=".55" stop-color="#174640"/><stop offset="1" stop-color="#1d3f5c"/></linearGradient>
+<radialGradient id="hl"><stop offset="0" stop-color="#4fd1b0" stop-opacity=".42"/><stop offset="1" stop-color="#4fd1b0" stop-opacity="0"/></radialGradient>
+<radialGradient id="vi"><stop offset="0" stop-color="#6b5bd6" stop-opacity=".5"/><stop offset="1" stop-color="#6b5bd6" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="590" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="590" height="300" fill="url(#bg)"/>
+<ellipse class="glow" cx="147.5" cy="0" rx="188.8" ry="210" fill="url(#hl)"/>
+<ellipse cx="590" cy="300" rx="177" ry="180" fill="url(#vi)"/>
+<rect x="16" y="16" width="558" height="268" rx="18" fill="#0a1e22" fill-opacity=".82" stroke="#5fd6bb" stroke-opacity=".35" stroke-width="1.5"/>
+<text class="m" x="48" y="78" font-size="30" font-weight="700" fill="#f1fbf8">RagChatbot<tspan class="cur" fill="#7ff0d4">_</tspan></text>
+<text x="48" y="120" font-size="21" fill="#a5cfc6">Chat with your own documents,</text><text x="48" y="148" font-size="21" fill="#a5cfc6">with cited sources.</text>
+<rect x="48" y="196" width="58.9" height="34" rx="17" fill="#17383a" stroke="#5fd6bb" stroke-opacity=".4"/><text class="m" x="62" y="219" font-size="17" fill="#7ff0d4">rag</text><rect x="116.9" y="196" width="110.4" height="34" rx="17" fill="#17383a" stroke="#5fd6bb" stroke-opacity=".4"/><text class="m" x="130.9" y="219" font-size="17" fill="#7ff0d4">chromadb</text><rect x="237.3" y="196" width="120.7" height="34" rx="17" fill="#17383a" stroke="#5fd6bb" stroke-opacity=".4"/><text class="m" x="251.3" y="219" font-size="17" fill="#7ff0d4">langchain</text><text x="48" y="262" font-size="17" fill="#a5cfc6">1 star, updated Jul 2026</text>
+<circle cx="492" cy="104" r="44" fill="none" stroke="#20413f" stroke-width="10"/>
+<circle class="ring" cx="492" cy="104" r="44" fill="none" stroke="#4b8fe0" stroke-width="10" stroke-dasharray="149.3 276.5" transform="rotate(-90 492 104)"/>
+<text x="492" y="111" text-anchor="middle" font-size="21" font-weight="700" fill="#f1fbf8">54%</text>
+<text x="492" y="176" text-anchor="middle" font-size="17" fill="#a5cfc6">TypeScript</text></g>
+<rect x="1" y="1" width="588" height="298" rx="21" fill="none" stroke="#5fd6bb" stroke-opacity=".4" stroke-width="2"/>
+</svg>

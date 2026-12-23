@@ -19,10 +19,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: node scripts/city.mjs "$GITHUB_REPOSITORY_OWNER"
+      - run: node scripts/profile.mjs "$GITHUB_REPOSITORY_OWNER"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          CITY_NAME: Aayush Karki
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

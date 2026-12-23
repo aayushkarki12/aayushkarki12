@@ -1,20 +1,20 @@
-<a href="scripts/city.mjs">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
-    <img src="assets/city-light.svg" width="100%" alt="An animated 3D city built from my last year of GitHub contributions">
-  </picture>
-</a>
+<img src="assets/header.svg" width="100%" alt="Aayush Karki, full-stack developer">
 
-<p align="center"><sub>Every building is a day I contributed, and taller means more. Quiet days are parks. It rebuilds itself daily.</sub></p>
+## The city I built this year
 
-### Hi, I'm Aayush
+<img src="assets/city.svg" width="100%" alt="An animated 3D city built from my last year of GitHub contributions">
 
-I build full-stack web apps, mostly with FastAPI and PostgreSQL on the backend and React and TypeScript on the front.
+<p align="center"><sub>Every building is a day, taller means more contributions. It rebuilds itself daily.</sub></p>
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [**HRIS**](https://github.com/aayushkarki12/HRIS) | Multi-tenant HR system growing into a full ERP platform | FastAPI, PostgreSQL, React, MUI |
-| [**Meridian (AMS)**](https://github.com/aayushkarki12/AMS) | Attendance management with shift-aware clock in/out and role-based access | FastAPI, PostgreSQL, React, Tailwind, Docker |
-| [**RAG Chatbot**](https://github.com/aayushkarki12/RagChatbot) | Chat with your own documents, with streamed answers and cited sources | FastAPI, ChromaDB, LangChain, React |
+## Population
 
-[Portfolio source](https://github.com/aayushkarki12/MyPortfolio) · [How the city works](scripts/city.mjs)
+<img src="assets/stats.svg" width="100%" alt="Contributions, active days, best streak and public repos">
+
+## Landmarks
+
+<p align="center">
+  <a href="https://github.com/aayushkarki12/HRIS"><img src="assets/project-hris.svg" width="49%" alt="HRIS: multi-tenant HR system growing into a full ERP platform"></a>
+  <a href="https://github.com/aayushkarki12/AMS"><img src="assets/project-ams.svg" width="49%" alt="AMS: attendance management with shift-aware clock in and out"></a>
+  <a href="https://github.com/aayushkarki12/RagChatbot"><img src="assets/project-ragchatbot.svg" width="49%" alt="RagChatbot: chat with your own documents, with cited sources"></a>
+  <a href="https://github.com/aayushkarki12/MyPortfolio"><img src="assets/project-myportfolio.svg" width="49%" alt="MyPortfolio: interactive 3D portfolio"></a>
+</p>
